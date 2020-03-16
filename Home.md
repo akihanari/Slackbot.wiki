@@ -101,7 +101,9 @@ $ cd Slackbot
 
 ### 3.Talk API KEYの発行
 1. [recruit-tech TalkAPI](https://a3rt.recruit-tech.co.jp/product/talkAPI/)にアクセスし、「API KEY発行」をクリックします。メールアドレスを入力すると、API KEYが発行されます。
+
 <img src="https://github.com/akihanari/Slackbot/blob/images/talkapi.png" alt="talkAPI image" title="talkapi.png" width="50%" height="50%">
+
 ***
 
 ### 4. Python,必要なライブラリのインストール
@@ -127,21 +129,44 @@ $export TALK_API_KEY='TalkAPIキー'
 
  + アプリの作成
    + 画面右上の「New」→「Create new app」をクリックします。
+
      <img src="https://github.com/akihanari/Slackbot/blob/images/setup_09.png" alt="setup_09 image" title="setup_09.png" width="50%" height="50%">
+
+   + 「Appname」を入力します。このAppnameは一意みたいなので、好きな名前を付けてください。入力できたら、「Create app」をクリックします。
+
+     <img src="https://github.com/akihanari/Slackbot/blob/images/setup_10.png" alt="setup_10 image" title="setup_10.png" width="50%" height="50%">
 
  + Settings
    + Confing Varsの「Add」で、メモしておいたAPIキーを設定します  
 （※**key**には下記のkey名、**value**にはそれぞれ取得したAPIキーを設定してください）。
+   + Buildpacksの「Add buildpack」でPythonを選択します。
+
+     <img src="https://github.com/akihanari/Slackbot/blob/images/setup_11.png" alt="setup_11 image" title="setup_11.png" width="50%" height="50%">
+     <img src="https://github.com/akihanari/Slackbot/blob/images/setup_12.png" alt="setup_12 image" title="setup_12.png" width="50%" height="50%">
 
     | key | value |
     | :--- | :--- |
     | SLACKBOT_API_TOKEN | SlackAPIキー |
     | TALK_API_KEY | TalkAPIキー |
 
-   + Buildpacksの「Add buildpack」でPythonを選択します。
 
  + Deploy
-   + GitHubのリポジトリを連携します。
+   + 中央の「GitHub」をクリックします。
+
+     <img src="https://github.com/akihanari/Slackbot/blob/images/setup_13.png" alt="setup_13 image" title="setup_13.png" width="50%" height="50%">
+
+   + GitHubの連携をします。（参考：[heroku 初級編 - GitHub から deploy してみよう -](https://qiita.com/sho7650/items/ebd87c5dc2c4c7abb8f0)）
+     「Connect to GitHub」をクリックして、GitHubアカウントを認証・連携します。
+
+   + 連携ができたら、「Search for a repository to connect to」の下のボックスに「Slackbot」を入力、「Search」をクリックします。下にフォークしてきたリポジトリが表示されたら、右の「Connect」をクリックします。
+
+     <img src="https://github.com/akihanari/Slackbot/blob/images/setup_14.png" alt="setup_14 image" title="setup_14.png" width="50%" height="50%">
+
+   + 無事Connectできたら、「Manual deploy」のbranchが「master」になっていることを確認し、「Deploy Branch」をクリックします。
+
+     <img src="https://github.com/akihanari/Slackbot/blob/images/setup_15.png" alt="setup_15 image" title="setup_15.png" width="50%" height="50%">
+
+
 
 
 ### 6.テスト
@@ -172,6 +197,7 @@ API:
 
 Heroku:
 + [pythonで作ったSlackBotを常駐化するまでの備忘録](https://qiita.com/usomaru/items/6eed064690cdb7988e54)
++ [heroku 初級編 - GitHub から deploy してみよう -](https://qiita.com/sho7650/items/ebd87c5dc2c4c7abb8f0)
 
 ## URL
 [GitHub](https://github.com/akihanari/Slackbot)
