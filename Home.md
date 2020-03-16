@@ -1,14 +1,12 @@
-## ※👷‍♂️ただいま工事中です👷‍♀️※
-
-<img src="https://github.com/akihanari/Slackbot/blob/images/top.png" alt="top image" title="top.png" width="489" height="219">
-
-# Slackbot(for-ni-to)
+# Slackbot(for-ni-to)  <img src="https://github.com/akihanari/Slackbot/blob/master/image/icon.png" alt="icon image" title="icon.png" width="32" height="32"> Wiki
 
 これはあなたの日常を癒してくれる、メイド型Slackbot、for-ni-to(ふぉにと)です。
 
+<img src="https://github.com/akihanari/Slackbot/blob/images/top.png" alt="top image" title="top.png" width="489" height="219">
+
 ## 主な機能
 
-+ Qiita検索
++ Qiita記事検索
 + 天気予報
 + 電車遅延情報
 + カレンダー表示
@@ -35,17 +33,8 @@
 
 + Python-3.7.0
   + ライブラリ
-    + certifi==2019.11.28
-    + chardet==3.0.4
-    + idna==2.9
     + pya3rt==1.1
-    + requests==2.12.4
-    + six==1.14.0
     + slackbot==0.5.6
-    + slackclient==2.5.0
-    + slacker==0.14.0
-    + urllib3==1.25.8
-    + websocket-client==0.44.0
 
  ## 使用API
 
@@ -73,7 +62,8 @@
 
 
 ### 1.リポジトリをフォーク & クローン
-1.このリポジトリをフォーク、クローンします。
+ + このリポジトリをフォーク、クローンします。
+(※Herokuで常時稼働させる場合はクローン不要)
 
 ```
 $ git clone https://github.com/akihanari/Slackbot
@@ -81,34 +71,36 @@ $ cd Slackbot
 ```
 
 ### 2.ボットインテグレーションの追加 & Slack APIトークンの発行
-1. [こちらのURL](https://my.slack.com/services/new/bot)にサインインします。
-2. ボットのユーザー名（for-ni-to）を追加し、「ボットインテグレーションを追加する」をクリックします。
+ + [こちらのURL](https://my.slack.com/services/new/bot)にサインインします。
+ + ボットのユーザー名（for-ni-to）を追加し、「ボットインテグレーションを追加する」をクリックします。
 <img src="https://github.com/akihanari/Slackbot/blob/images/setup_01.png" alt="setup_01 image" title="setup_01.png" width="50%" height="50%">
 
-3. APIトークンが発行されます(赤い四角の部分)。これをメモしておきます。
+ + APIトークンが発行されます(赤い四角の部分)。これをメモしておきます。
 <img src="https://github.com/akihanari/Slackbot/blob/images/setup_02.png" alt="setup_02 image" title="setup_02.png" width="50%" height="50%">
 
-4. botのアイコン画像を設定します(アイコン用の画像は/icon フォルダに格納されています)。
+ + botのアイコン画像を設定します(アイコン用の画像は/icon フォルダに格納されています)。
 <img src="https://github.com/akihanari/Slackbot/blob/images/setup_03.png" alt="setup_03 image" title="setup_03.png" width="50%" height="50%">
 
-5. 上記の設定を終えたら、「インテグレーションの保存」をクリックして保存します。
+ + 上記の設定を終えたら、「インテグレーションの保存」をクリックして保存します。
 <img src="https://github.com/akihanari/Slackbot/blob/images/setup_04.png" alt="setup_04 image" title="setup_04.png" width="50%" height="50%">
 
-6. Slackにbotの動作確認用のチャンネルを追加、チャンネル左上の人型のマークを押し、App→「アプリを追加する」からbotを追加します。
+ + Slackにbotの動作確認用のチャンネルを追加、チャンネル左上の人型のマークを押し、App→「アプリを追加する」からbotを追加します。
 <img src="https://github.com/akihanari/Slackbot/blob/images/setup_05.png" alt="setup_05 image" title="setup_05.png" width="50%" height="50%">
 
-7. ひとまずSlack側の設定は完了です。
+ + ひとまずSlack側の設定は完了です。
 
 ### 3.Talk API KEYの発行
-1. [recruit-tech TalkAPI](https://a3rt.recruit-tech.co.jp/product/talkAPI/)にアクセスし、「API KEY発行」をクリックします。メールアドレスを入力すると、API KEYが発行されます。
+ + [recruit-tech TalkAPI](https://a3rt.recruit-tech.co.jp/product/talkAPI/)にアクセスし、「API KEY発行」をクリックします。メールアドレスを入力すると、API KEYが発行されます。
 
 <img src="https://github.com/akihanari/Slackbot/blob/images/talkapi.png" alt="talkAPI image" title="talkapi.png" width="50%" height="50%">
 
-***
-
-### 4. Python,必要なライブラリのインストール
+### 4. （※ローカル環境で動かす場合）Python,必要なライブラリのインストール
  + Python3.7.0の仮想環境を作成します。
  + 必要なライブラリをインストールします。
+```
+$pip install pya3rt==1.1
+$pip install slackbot==0.5.6
+```
 
 ### 5-A. ローカル環境で動かす場合（PC起動時のみ動作）
  + 環境変数を設定
@@ -188,8 +180,6 @@ This software is released under the MIT License.
 ※アイコン画像はSlackのアイコン画像としてのみお使いください。
 
 # References
-
-*参考にした情報源（サイト・論文）などの情報、リンク*
 
 Slackbot:
 + [ビットログ](https://blog.bitmeister.jp/?p=3892)
