@@ -1,5 +1,5 @@
 ## 工事中
-<img src="https://github.com/akihanari/Slackbot/blob/images/top.jpg" alt="top image" title="top.png" width="489" height="219">
+<img src="https://github.com/akihanari/Slackbot/blob/images/top.png" alt="top image" title="top.png" width="489" height="219">
 
 # Slackbot(for-ni-to)
 
@@ -15,6 +15,7 @@
 
 ***デモ***
 
+<img src="https://github.com/akihanari/Slackbot/blob/images/demo.gif" alt="demo image" title="demo.gif" width="600" height="400">
 ![demo](https://github.com/akihanari/Slackbot/blob/images/demo.gif)
 
 ## コマンド
