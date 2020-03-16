@@ -1,4 +1,5 @@
-<img src="top.jpg" alt="top image" title="top.png" width="489" height="219">
+## 工事中
+<img src="https://github.com/akihanari/Slackbot/blob/images/top.jpg" alt="top image" title="top.png" width="489" height="219">
 
 # Slackbot(for-ni-to)
 
@@ -14,8 +15,7 @@
 
 ***デモ***
 
-*動作をGIFアニメにして貼る<br>*
-![demo](demo.gif)
+![demo](https://github.com/akihanari/Slackbot/blob/images/demo.gif)
 
 ## コマンド
 
@@ -135,7 +135,7 @@ mail to: akihanari@mail.com
 ## ライセンス
 This software is released under the MIT License, see LICENSE.
 
-[MIT](http://TomoakiTANAKA.mit-license.org)
+[MIT]()
 ※アイコン画像はSlackのアイコン画像としてのみお使いください。
 
 # References
