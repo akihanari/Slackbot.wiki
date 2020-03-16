@@ -63,10 +63,20 @@
 
 ### ローカル環境で動かす場合（PC起動時のみ動作）
 1. リポジトリをクローンする。
-2. [こちらのURL](https://my.slack.com/services/new/bot)にサインインして、カスタムインテグレーションを追加する。
-3. Slack APIを取得する。
-4. Talk APIを取得する。
+2. [こちらのURL](https://my.slack.com/services/new/bot)にサインインして、カスタムインテグレーションを追加します。
+3. Slack APIを取得します。
+4. Talk APIを取得します。
 <img src="https://github.com/akihanari/Slackbot/blob/images/talkapi.png" alt="talkAPI image" title="talkapi.png" width="415" height="295">
+
+#### 2.カスタムインテグレーションの追加
+1. [こちらのURL](https://my.slack.com/services/new/bot)にサインインします。
+2. ボットのユーザー名（for-ni-to..._何でもいいかも？_）を追加し、「ボットインテグレーションを追加する」をクリックします。
+<img src="https://github.com/akihanari/Slackbot/blob/images/setup_01.png" alt="setup_01 image" title="setup_01.png" width="415" height="249">
+
+3. APIトークンが発行されます。
+<img src="https://github.com/akihanari/Slackbot/blob/images/setup_01.png" alt="setup_01 image" title="setup_02.png" width="415" height="249">
+4. 
+5. 
 
 5. PCに環境変数を設定する(下記参照)
 ```
