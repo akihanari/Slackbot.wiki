@@ -1,9 +1,10 @@
-## 工事中
+## ※👷‍♂️ただいま工事中です👷‍♀️※
+
 <img src="https://github.com/akihanari/Slackbot/blob/images/top.png" alt="top image" title="top.png" width="489" height="219">
 
 # Slackbot(for-ni-to)
 
-これはあなたの日常を癒してくれる、メイド型Slackbotです。
+これはあなたの日常を癒してくれる、メイド型Slackbot、for-ni-to(ふぉにと)です。
 
 ## 主な機能
 
@@ -37,12 +38,12 @@
     + certifi==2019.11.28
     + chardet==3.0.4
     + idna==2.9
-    + pya3rt==1.1 *
+    + pya3rt==1.1
     + requests==2.12.4
     + six==1.14.0
-    + slackbot==0.5.6 *
+    + slackbot==0.5.6
     + slackclient==2.5.0
-    + slacker==0.14.0 *
+    + slacker==0.14.0
     + urllib3==1.25.8
     + websocket-client==0.44.0
 
@@ -57,19 +58,18 @@
 
 
 ## Setup
-1. リポジトリをクローン
+1. リポジトリをフォーク&クローン
 2. ボットインテグレーションを追加、Slack APIを取得
 3. Talk APIを取得
 4. Python,必要なライブラリのインストール
-5.
- ローカル環境で動かす場合（PC起動時のみ動作）
- + 環境変数を設定
- Herokuで常時稼働させる場合
- + Herokuでアプリの作成
- + HerokuにGitHubのリポジトリを連携
- + Herokuに環境変数を設定
-6. テスト
-7. 完成！
+5. A.ローカル環境で動かす場合（PC起動時のみ動作）
+   + 環境変数を設定
+
+   B.Herokuで常時稼働させる場合
+   + Herokuでアプリの作成
+   + HerokuにGitHubのリポジトリを連携
+   + Herokuに環境変数を設定
+6. 完成！
 
 
 ### 1.リポジトリをフォーク & クローン
@@ -107,6 +107,8 @@ $ cd Slackbot
 ***
 
 ### 4. Python,必要なライブラリのインストール
+ + Python3.7.0の仮想環境を作成します。
+ + 必要なライブラリをインストールします。
 
 ### 5-A. ローカル環境で動かす場合（PC起動時のみ動作）
  + 環境変数を設定
@@ -114,6 +116,11 @@ $ cd Slackbot
 ```
 $export SLACKBOT_API_TOKEN='SlackAPIキー'
 $export TALK_API_KEY='TalkAPIキー'
+```
+ + 起動コマンド
+  cloneしたフォルダへ移動し、以下のコマンドを実行します。
+```
+$python run.py
 ```
 
 ### 5-B. Herokuで常時稼働させる場合
@@ -166,17 +173,13 @@ $export TALK_API_KEY='TalkAPIキー'
 
      <img src="https://github.com/akihanari/Slackbot/blob/images/setup_15.png" alt="setup_15 image" title="setup_15.png" width="50%" height="50%">
 
-
-
-
-### 6.テスト
-
-### 7. 完成！
+### 6. 完成です！ for-ni-toちゃんに色々話しかけてみてくださいね！
+<img src="https://github.com/akihanari/Slackbot/blob/images/top.png" alt="top image" title="top.png" width="489" height="219">
 
 ## 作者
 akihanari
 
-Twitter: [@akihanari](https://twitter.com/akihanari)
+Twitter: [@akihanari](https://twitter.com/akihanari)  
 mail to: akihanari@mail.com
 
 ## ライセンス
