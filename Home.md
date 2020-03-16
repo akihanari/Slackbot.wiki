@@ -1,12 +1,8 @@
-<!--
-*最初にアイキャッチ画像などを表示*
+<img src="top.jpg" alt="top image" title="top.png" width="489" height="219">
 
 # Slackbot(for-ni-to)
 
-*このソフトはどんなもので、何ができるのかを書く（概要）
-合わせて、簡単なデモ（使用例）などスクリーンショットやGIFアニメで表示*
-
-あなたの日常を癒してくれる、メイド型Slackbotです。
+これはあなたの日常を癒してくれる、メイド型Slackbotです。
 
 ## 主な機能
 
@@ -19,7 +15,7 @@
 ***デモ***
 
 *動作をGIFアニメにして貼る<br>*
-![デモ](https://image-url.gif)
+![demo](demo.gif)
 
 ## コマンド
 
