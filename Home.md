@@ -13,15 +13,14 @@
 + カレンダー表示
 + 雑談
 
-***デモ***
+## デモ
 
-<img src="https://github.com/akihanari/Slackbot/blob/images/demo.gif" alt="demo image" title="demo.gif" width="600" height="400">
-![demo](https://github.com/akihanari/Slackbot/blob/images/demo.gif)
+<img src="https://github.com/akihanari/Slackbot/blob/images/demo.gif" alt="demo image" title="demo.gif" width="480" height="320">
 
 ## コマンド
 
 | コマンド | 説明 | 例 |
-| ::- | ::- | ::- |
+| :--- | :--- | :--- |
 | help! | ヘルプを表示します | help! |
 | qiita! 検索ワード | Qiitaの記事を検索(5件のみ表示)します | qiita! Python |
 | weather! 都道府県 都市 | 天気予報を表示します | weather! 神奈川 横浜 |
@@ -30,18 +29,7 @@
 
 + ```weather!``` など単体でコマンドを実行した場合は補助機能があります
 
-*ここにスクリーンショット*
-
-
 ## 動作環境
-
-*使用言語とバージョン、必要なライブラリとそのバージョンを書く
-Pythonならrequirements.txtを用意するのも良い*
-
-- python-3.7.0
-- Slackのワークスペース
-- Heroku
-
 
 + Python-3.7.0
   + ライブラリ
@@ -67,8 +55,7 @@ Pythonならrequirements.txtを用意するのも良い*
  →メールアドレスを登録することでAPIキーを取得できる
 
 
-
- # Setup
+## Setup
  セットアップ方法を書く。用意するハードウェアとソフトウェアをセットアップするためのコマンドを記載する
 
 ## 使い方
@@ -79,7 +66,8 @@ Pythonならrequirements.txtを用意するのも良い*
 2. [こちらのURL](https://my.slack.com/services/new/bot)にサインインして、カスタムインテグレーションを追加する。
 3. Slack APIを取得する。
 4. Talk APIを取得する。
-![talkAPI](https://github.com/akihanari/Slackbot/blob/images/talkapi.png)
+<img src="https://github.com/akihanari/Slackbot/blob/images/talkapi.png" alt="talkAPI image" title="talkapi.png" width="415" height="295">
+
 5. PCに環境変数を設定する(下記参照)
 ```
 $export SLACKBOT_API_TOKEN='SlackAPIキー'
@@ -95,7 +83,7 @@ $export TALK_API_KEY='TalkAPIキー'
 5. Herokuでアプリを作成
 6. Herokuに環境変数を設定
 | key | value |
-| ::- | ::- |
+| :--- | :--- |
 | SLACKBOT_API_TOKEN | SlackAPIキー |
 | TALK_API_KEY | TalkAPIキー |
 7. Deploy
@@ -107,27 +95,7 @@ $ git clone https://github.com/akihanari/Slackbot
 $ cd Slackbot
 ```
 
-## テスト ?
-
-1. 使い方
-2. 使い方
-3. 使い方
-
-## デプロイ ?
-
-1. デプロイ
-2. デプロイ
-3. デプロイ
-
-## その他 ?
-
-その他その他その他その他
-その他その他その他その他
-その他その他その他その他
-その他その他その他その他
-
 ## 作者
-*作者を明示する。特に、他者が作成したコードを利用する場合は、そのコードのライセンスに従った上で、リポジトリのそれぞれのコードのオリジナルの作者が誰か分かるように明示する（私はそれが良いと思い自主的にしています）。*
 akihanari
 
 [@akihanari](https://twitter.com/akihanari)
@@ -136,7 +104,6 @@ mail to: akihanari@mail.com
 ## ライセンス
 This software is released under the MIT License, see LICENSE.
 
-[MIT]()
 ※アイコン画像はSlackのアイコン画像としてのみお使いください。
 
 # References
@@ -155,4 +122,3 @@ Heroku:
 
 ## URL
 [GitHub](https://github.com/akihanari/Slackbot)
--->
