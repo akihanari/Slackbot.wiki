@@ -17,7 +17,7 @@
 
 <img src="https://github.com/akihanari/Slackbot/blob/images/demo.gif" alt="demo image" title="demo.gif" width="480" height="320">
 
-## コマンド
+## 使い方（コマンド）
 
 | コマンド | 説明 | 例 |
 | :--- | :--- | :--- |
@@ -28,6 +28,7 @@
 | calendar! 年 月 | カレンダーを表示します | calendar! 2020 3 |
 
 + ```weather!``` など単体でコマンドを実行した場合は補助機能があります
++ その他雑談ができます
 
 ## 動作環境
 
@@ -36,7 +37,7 @@
     + certifi==2019.11.28
     + chardet==3.0.4
     + idna==2.9
-    + pya3rt==1.1
+    + pya3rt==1.1 *
     + requests==2.12.4
     + six==1.14.0
     + slackbot==0.5.6 *
@@ -52,67 +53,109 @@
  + [Livedoor お天気Webサービス](http://weather.livedoor.com/weather_hacks/webservice)
  + [鉄道遅延情報のjson](https://rti-giken.jp/fhc/api/train_tetsudo/)
  + [recruit-tech TalkAPI](https://a3rt.recruit-tech.co.jp/product/talkAPI/)
- →メールアドレスを登録することでAPIキーを取得できる
+ →Setup参照
 
 
 ## Setup
- セットアップ方法を書く。用意するハードウェアとソフトウェアをセットアップするためのコマンドを記載する
+1. リポジトリをクローン
+2. ボットインテグレーションを追加、Slack APIを取得
+3. Talk APIを取得
+4. Python,必要なライブラリのインストール
+5.
+ ローカル環境で動かす場合（PC起動時のみ動作）
+ + 環境変数を設定
+ Herokuで常時稼働させる場合
+ + Herokuでアプリの作成
+ + HerokuにGitHubのリポジトリを連携
+ + Herokuに環境変数を設定
+6. テスト
+7. 完成！
 
-## 使い方
-使い方。なるべく具体的に書く。サンプルも書く
 
-### ローカル環境で動かす場合（PC起動時のみ動作）
-1. リポジトリをクローンする。
-2. [こちらのURL](https://my.slack.com/services/new/bot)にサインインして、カスタムインテグレーションを追加します。
-3. Slack APIを取得します。
-4. Talk APIを取得します。
-<img src="https://github.com/akihanari/Slackbot/blob/images/talkapi.png" alt="talkAPI image" title="talkapi.png" width="415" height="295">
-
-#### 2.カスタムインテグレーションの追加
-1. [こちらのURL](https://my.slack.com/services/new/bot)にサインインします。
-2. ボットのユーザー名（for-ni-to..._何でもいいかも？_）を追加し、「ボットインテグレーションを追加する」をクリックします。
-<img src="https://github.com/akihanari/Slackbot/blob/images/setup_01.png" alt="setup_01 image" title="setup_01.png" width="415" height="249">
-
-3. APIトークンが発行されます。
-<img src="https://github.com/akihanari/Slackbot/blob/images/setup_01.png" alt="setup_01 image" title="setup_02.png" width="415" height="249">
-4. 
-5. 
-
-5. PCに環境変数を設定する(下記参照)
-```
-$export SLACKBOT_API_TOKEN='SlackAPIキー'
-$export TALK_API_KEY='TalkAPIキー'
-```
-6. ```$python run.py```
-
-### Herokuで常時稼働させる場合
-1. このリポジトリをフォークする。
-2. [こちらのURL](https://my.slack.com/services/new/bot)にサインインして、カスタムインテグレーションを追加する。
-3. Slack API Tokenを取得
-4. Talk API キーを取得
-5. Herokuでアプリを作成
-6. Herokuに環境変数を設定
-| key | value |
-| :--- | :--- |
-| SLACKBOT_API_TOKEN | SlackAPIキー |
-| TALK_API_KEY | TalkAPIキー |
-7. Deploy
-
-## インストール
+### 1.リポジトリをフォーク & クローン
+1.このリポジトリをフォーク、クローンします。
 
 ```
 $ git clone https://github.com/akihanari/Slackbot
 $ cd Slackbot
 ```
 
+### 2.ボットインテグレーションの追加 & Slack APIトークンの発行
+1. [こちらのURL](https://my.slack.com/services/new/bot)にサインインします。
+2. ボットのユーザー名（for-ni-to）を追加し、「ボットインテグレーションを追加する」をクリックします。
+<img src="https://github.com/akihanari/Slackbot/blob/images/setup_01.png" alt="setup_01 image" title="setup_01.png" width="50%" height="50%">
+
+3. APIトークンが発行されます(赤い四角の部分)。これをメモしておきます。
+<img src="https://github.com/akihanari/Slackbot/blob/images/setup_02.png" alt="setup_02 image" title="setup_02.png" width="50%" height="50%">
+
+4. botのアイコン画像を設定します(アイコン用の画像は/icon フォルダに格納されています)。
+<img src="https://github.com/akihanari/Slackbot/blob/images/setup_03.png" alt="setup_03 image" title="setup_03.png" width="50%" height="50%">
+
+5. 上記の設定を終えたら、「インテグレーションの保存」をクリックして保存します。
+<img src="https://github.com/akihanari/Slackbot/blob/images/setup_04.png" alt="setup_04 image" title="setup_04.png" width="50%" height="50%">
+
+6. Slackにbotの動作確認用のチャンネルを追加、チャンネル左上の人型のマークを押し、App→「アプリを追加する」からbotを追加します。
+<img src="https://github.com/akihanari/Slackbot/blob/images/setup_05.png" alt="setup_05 image" title="setup_05.png" width="50%" height="50%">
+
+7. ひとまずSlack側の設定は完了です。
+
+### 3.Talk API KEYの発行
+1. [recruit-tech TalkAPI](https://a3rt.recruit-tech.co.jp/product/talkAPI/)にアクセスし、「API KEY発行」をクリックします。メールアドレスを入力すると、API KEYが発行されます。
+<img src="https://github.com/akihanari/Slackbot/blob/images/talkapi.png" alt="talkAPI image" title="talkapi.png" width="50%" height="50%">
+***
+
+### 4. Python,必要なライブラリのインストール
+
+### 5-A. ローカル環境で動かす場合（PC起動時のみ動作）
+ + 環境変数を設定
+　PCに環境変数を設定します(下記参照)。
+```
+$export SLACKBOT_API_TOKEN='SlackAPIキー'
+$export TALK_API_KEY='TalkAPIキー'
+```
+
+### 5-B. Herokuで常時稼働させる場合
+ + Herokuの会員登録
+   + [Herokuの公式サイト](https://jp.heroku.com/)にアクセスし、「無料で会員登録」をクリックします。
+
+     <img src="https://github.com/akihanari/Slackbot/blob/images/setup_06.png" alt="setup_06 image" title="setup_06.png" width="50%" height="50%">
+
+   + 必要事項が記入できたら、「無料アカウント作成」をクリックします。
+
+     <img src="https://github.com/akihanari/Slackbot/blob/images/setup_07.png" alt="setup_07 image" title="setup_07.png" width="50%" height="50%">
+     <img src="https://github.com/akihanari/Slackbot/blob/images/setup_08.png" alt="setup_08 image" title="setup_08.png" width="50%" height="50%">
+
+ + アプリの作成
+   + 画面右上の「New」→「Create new app」をクリックします。
+     <img src="https://github.com/akihanari/Slackbot/blob/images/setup_09.png" alt="setup_09 image" title="setup_09.png" width="50%" height="50%">
+
+ + Settings
+   + Confing Varsの「Add」で、メモしておいたAPIキーを設定します  
+（※**key**には下記のkey名、**value**にはそれぞれ取得したAPIキーを設定してください）。
+
+    | key | value |
+    | :--- | :--- |
+    | SLACKBOT_API_TOKEN | SlackAPIキー |
+    | TALK_API_KEY | TalkAPIキー |
+
+   + Buildpacksの「Add buildpack」でPythonを選択します。
+
+ + Deploy
+   + GitHubのリポジトリを連携します。
+
+
+### 6.テスト
+
+### 7. 完成！
+
 ## 作者
 akihanari
 
-[@akihanari](https://twitter.com/akihanari)
+Twitter: [@akihanari](https://twitter.com/akihanari)
 mail to: akihanari@mail.com
 
 ## ライセンス
-This software is released under the MIT License, see LICENSE.
+This software is released under the MIT License.
 
 ※アイコン画像はSlackのアイコン画像としてのみお使いください。
 
@@ -121,7 +164,7 @@ This software is released under the MIT License, see LICENSE.
 *参考にした情報源（サイト・論文）などの情報、リンク*
 
 Slackbot:
-+ [ビットログ](https://blog.bitmeister.jp/?p=3911)
++ [ビットログ](https://blog.bitmeister.jp/?p=3892)
 
 API:
 + [Slackbot備忘録(1)](https://qiita.com/usomaru/items/529b6f40902ee1eda125)
